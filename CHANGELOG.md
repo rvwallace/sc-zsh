@@ -6,6 +6,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### 2026-12-04
+
+- Excluded `op` commands and common secret assignments from saved Zsh history
+- Raised the in-memory and saved Zsh history limits to 100,000 entries
+- Removed the unused Oh My Zsh `HISTDUP` setting
+
 ### 2026-11-25
 
 - Skip interactive widget loading when agents explicitly source `.zshrc` in a noninteractive shell, while preserving personal post-file command initialization

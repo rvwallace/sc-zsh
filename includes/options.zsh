@@ -5,12 +5,12 @@
 # ---------------------
 # History
 # ---------------------
-HISTSIZE=10000
+HISTSIZE=100000
 HISTFILE="$HOME/.zsh_history"
 # shellcheck disable=SC2034  # Used by Zsh history system
 SAVEHIST=$HISTSIZE
 # shellcheck disable=SC2034  # Used by Zsh history system
-HISTDUP=erase
+HISTORY_IGNORE='(op|op *|export *_TOKEN=*|*_TOKEN=*|export *_KEY=*|*_KEY=*|export *_SECRET=*|*_SECRET=*|export *PASSWORD=*|*PASSWORD=*)'
 # Set restrictive permissions on history file (atomic umask approach prevents TOCTOU)
 if [[ ! -f "$HISTFILE" ]]; then (umask 077; touch "$HISTFILE"); fi
 setopt extendedhistory          # Save timestamp of command

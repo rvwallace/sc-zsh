@@ -116,7 +116,7 @@ def functional(home):
         initial = clean(shell.output)
         assert not re.search(r"error|failed|not found|can't change", initial, re.I), initial
         checks = (
-            "[[ $TERM == tmux-256color && $HISTSIZE == 10000 && $SAVEHIST == 10000 ]]",
+            "[[ $TERM == tmux-256color && $HISTSIZE == 100000 && $SAVEHIST == 100000 ]]",
             "[[ $widgets[edit-command-line] == user:* && $(bindkey -M emacs '^O') == *edit-command-line* ]]",
             "[[ $(bindkey -M viins '^O') == *edit-command-line* && $(bindkey '^X^E') == *edit-command-line* ]]",
             "(( $+functions[compdef] && $+functions[_fzf_complete] && $+functions[fzf-history-widget] ))",
